@@ -1,9 +1,9 @@
 cask "helium-linux" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.22.2.1"
-  sha256 arm64_linux:  "ba8f96fed7620a64f14d7a5606039a2ef012890d5fa3b53932cf869fb962d985",
-         x86_64_linux: "f7546bc7dd86027e924916fdeb62604dfc9b4507bc74c572cbd1c596cec4d0ca"
+  version "0.22.5.1"
+  sha256 arm64_linux:  "6cd7e8558de988e78515382395d990066b651bd32ec99704fd4fe9413b52e8c3",
+         x86_64_linux: "2d5ba1e03c4da061de9adf2b714b967ab55b7b017b37cd93080fdb97c0038886"
 
   url "https://github.com/imputnet/helium-linux/releases/download/#{version}/helium-#{version}-#{arch}_linux.tar.xz"
   name "Helium"
